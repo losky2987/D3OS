@@ -34,6 +34,7 @@ members = [
     "os/application/ipctest",
 
     "os/application/imed", # support keyboard layouts and input methodes
+    "os/application/dmesg",
 ]
 
 # [profile.release]
